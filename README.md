@@ -1,0 +1,1 @@
+# I make 2 html page admin and index . In admin page admin can add the quiz and see the result and index page user are interact css page are use to desing the pages and javascript are use to make webpages interactive fast and dynamic 

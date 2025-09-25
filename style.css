@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(186, 202, 147);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+h1{
+    align-items: center;
+}
+.container{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 450px;
+}
+button{
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    border: none;
+    background: whitesmoke;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.question-block {
+    margin-bottom: 20px;
+
+}
